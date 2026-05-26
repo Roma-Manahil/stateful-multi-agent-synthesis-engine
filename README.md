@@ -151,7 +151,7 @@ GRAPH STEPS: Executed Wikipedia Data Fetch -> Fallback Engaged Due to Tool Excep
 ==================================================
 ```
 
-### 🧠 Diagnostic Evaluation of System Resiliency
+### Diagnostic Evaluation of System Resiliency
 
 During Test 3, the underlying API tool wrapper encountered a severe `JSONDecodeError: Expecting value: line 1 column 1 (char 0)` because the source endpoint blocked the user-agent or returned an empty payload. In a standard linear script (like Phase 1), this would raise an unhandled exception, causing an immediate runtime crash. 
 
