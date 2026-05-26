@@ -190,6 +190,6 @@ Create a `.env` file in the root directory of your project:
 GROQ_API_KEY="your_actual_groq_api_key_here"
 ```
 
-### Author
+## Author
 Computer Engineering Student at National University of Sciences and Technology (NUST), Pakistan
 * **Core Competencies:** Low-Level System Design, Finite State Machine Architecture, Memory-Safe Agent Orchestration.
