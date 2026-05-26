@@ -66,6 +66,3 @@ api_wrapper = WikipediaAPIWrapper(top_k_results=1, doc_content_chars_max=5000)
 wiki_tool = WikipediaQueryRun(api_wrapper=api_wrapper)
 
 
-
-
-#GOOGLE_API_KEY="AIzaSyC7Q1_yPhOtM0IKejPgVSx19H4kdvS3-Ms"   --- default api key
